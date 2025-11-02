@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+  padding: 30px;
+}
+
+.quiz-box {
+  background-color: aquamarine;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  border: 2px solid gray;
+  font-size: 16px;
+}
